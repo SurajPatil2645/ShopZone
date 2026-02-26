@@ -1,0 +1,52 @@
+/* Google Fonts Import - Creative Font Collection */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Poppins:wght@300;400;500;600;700;800&family=Comfortaa:wght@300;400;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+/* Font Family Definitions */
+:root {
+  --font-display: 'Playfair Display', serif;
+  --font-sans-primary: 'Outfit', sans-serif;
+  --font-sans-secondary: 'Poppins', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-inter: 'Inter', sans-serif;
+  --font-comfortaa: 'Comfortaa', cursive;
+  --font-dm-sans: 'DM Sans', sans-serif;
+}
+
+/* Apply fonts to body elements */
+html, body {
+  font-family: var(--font-inter);
+}
+
+/* Display fonts for headings */
+h1, h2, .heading-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h3, h4, .heading-primary {
+  font-family: var(--font-sans-primary);
+  font-weight: 700;
+}
+
+.heading-secondary {
+  font-family: var(--font-sans-secondary);
+  font-weight: 600;
+}
+
+.text-accent {
+  font-family: var(--font-comfortaa);
+  font-weight: 700;
+}
+
+/* Monospace for code */
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
+/* DM Sans for UI labels */
+.label, label {
+  font-family: var(--font-dm-sans);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
